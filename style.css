@@ -1,0 +1,311 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    line-height: 1.6;
+}
+
+/* NAVBAR BLUR */
+.topbar {
+    position: sticky;
+    top: 0;
+    background: rgba(20,20,20,0.4);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.nav {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.brand-badge {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: linear-gradient(#4b7ce6, #00bcd4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+.menu a:hover,
+.menu a.active {
+    background: rgba(255,255,255,0.2);
+}
+
+/* TOGGLE */
+.theme-toggle {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    background: rgba(255,255,255,0.2);
+    color: white;
+}
+
+/* HEADER */
+.page-head {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* IMAGE */
+/* IMAGE (untuk yang lama pakai div) */
+.cover {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.card:hover .cover {
+    transform: scale(1.1);
+}
+
+/* IMAGE (untuk foto lokal pakai img) */
+.cover-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+/* efek hover biar sama */
+.card:hover .cover-img {
+    transform: scale(1.1);
+}
+.cover {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    transition: 0.4s;
+}
+
+.card:hover .cover {
+    transform: scale(1.1);
+}
+
+/* CONTENT */
+.pad {
+    padding: 15px;
+}
+
+.tag {
+    background: #00bcd4;
+    color: white;
+    padding: 3px 6px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.meta {
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.small {
+    font-size: 14px;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: #333;
+    color: white;
+    margin-top: 20px;
+}
+
+/* DARK MODE */
+body.dark {
+    background: #0f172a;
+    color: white;
+}
+
+body.dark .card {
+    background: #1e293b;
+}
+
+body.dark .footer {
+    background: #111827;
+}
+
+/* ANIMATION */
+.post {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 0.8s forwards;
+}
+
+.post:nth-child(2){animation-delay:0.2s;}
+.post:nth-child(3){animation-delay:0.4s;}
+.post:nth-child(4){animation-delay:0.6s;}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===================== */
+/* CV STYLE (KERTAS) */
+/* ===================== */
+
+.cv-paper {
+    background: #fffdf8;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 30px;
+}
+
+/* KIRI */
+.cv-left {
+    border-right: 1px solid #ddd;
+    padding-right: 20px;
+}
+
+/* FOTO */
+.photo-frame {
+    width: 180px;
+    height: 220px;
+    border: 3px solid #333;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    background: #ddd;
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* NAMA */
+.cv-name {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.cv-role {
+    color: gray;
+    margin-bottom: 20px;
+}
+
+/* KONTAK */
+.cv-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-item {
+    background: #f5f5f5;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* KANAN */
+.cv-right {
+    padding-left: 10px;
+}
+
+.cv-block {
+    margin-bottom: 20px;
+}
+
+.cv-block h2 {
+    margin: 10px 0;
+}
+
+/* TIMELINE */
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.timeline-item {
+    background: #f5f5f5;
+    padding: 10px;
+    border-left: 4px solid #4b7ce6;
+    border-radius: 6px;
+}
+
+/* DARK MODE CV */
+body.dark .cv-paper {
+    background: #1e293b;
+}
+
+body.dark .cv-left {
+    border-color: #444;
+}
+
+body.dark .contact-item,
+body.dark .timeline-item {
+    background: #334155;
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV | Suci</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">S</span>
+        <span>Suci</span>
+      </a>
+
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="blog.html">Blog</a>
+        <a class="active" href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+        <button class="theme-toggle" id="themeToggle">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="breadcrumb">Home / CV</p>
+        <h1>Curriculum Vitae</h1>
+        <p class="lead"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cv-paper">
+
+          <aside class="cv-left">
+            <div class="photo-frame">
+              <img src="CV Image.jpeg" alt="Foto Suci" class="profile-photo">
+            </div>
+
+            <h2 class="cv-name">Suci Ramadhani Safitri</h2>
+            <p class="cv-role">Mahasiswa / Web Enthusiast</p>
+
+            <div class="cv-contact">
+              <div class="contact-item">
+                <span>Alamat</span>
+                <strong>Indonesia</strong>
+              </div>
+              <div class="contact-item">
+                <span>Email</span>
+                <strong>suci24468@gmail.com</strong>
+              </div>
+              <div class="contact-item">
+                <span>Telepon</span>
+                <strong>081344343972</strong>
+              </div>
+            </div>
+          </aside>
+
+          <section class="cv-right">
+            <div class="cv-block">
+              <span class="tag">Profile</span>
+              <h2>Tentang Saya</h2>
+              <p>
+                Sedang mendalami web design dengan passion khusus pada estetika minimalis. Saya senang mengubah tampilan yang rumit menjadi desain yang simpel, terorganisir, dan rapi.
+              </p>
+            </div>
+
+            <div class="cv-block">
+              <span class="tag">Education</span>
+              <h2>Pendidikan</h2>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <h3>Universitas Mulawarman</h3>
+                  <p>2024 - Sekarang</p>
+                </div>
+                <div class="timeline-item">
+                  <h3>SMK Negeri 1 Marangkayu</h3>
+                  <p>2021 - 2024</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="cv-block">
+              <span class="tag">Skills</span>
+              <h2>Keahlian</h2>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <h3>HTML & CSS</h3>
+                  <p>Mampu membangun arsitektur situs yang semantik serta menerapkan desain responsif yang presisi di berbagai ukuran layar (mobile-first approach). 
+                    Fokus pada penulisan kode yang bersih untuk performa visual yang optimal.</p>
+                </div>
+                <div class="timeline-item">
+                  <h3>Jaringan Komputer</h3>
+                  <p>Memahami dasar-dasar jaringan komputer dan troubleshooting.</p>
+                </div>
+                <div class="timeline-item">
+                  <h3>Basic JavaScript</h3>
+                  <p>Mengimplementasikan logika pemrograman untuk membangun fitur website yang interaktif dan responsif terhadap aksi pengguna.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 • Suci Ramadhani Safitri</footer>
+
+  <script>
+    const toggle = document.getElementById("themeToggle");
+    const body = document.body;
+
+    toggle.addEventListener("click", () => {
+      body.classList.toggle("dark");
+      toggle.textContent = body.classList.contains("dark") ? "☀️" : "🌙";
+    });
+  </script>
+</body>
+</html>
